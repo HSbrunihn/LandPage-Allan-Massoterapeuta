@@ -12,18 +12,14 @@ export class Services {
   private readonly whatsapp = inject(Whatsapp);
 
  services: Service[] = [
-  {
-    name: 'Drenagem linfática',
-    description: 'Massagem suave que estimula o sistema linfático, reduzindo inchaços e retenção de líquidos.',
-    price: 150,
-    image: '/image/servicos/Drenagem-Infarica.png'
-  },
+  
   {
     name: 'Massagem relaxante',
     description: 'Movimentos calmos e envolventes que aliviam o estresse e promovem relaxamento profundo do corpo.',
     price: 140,
     image: '/image/servicos/Massagem-Relaxante.png'
   },
+
   {
     name: 'Liberação miofascial',
     description: 'Técnica que trabalha a fáscia muscular para aliviar tensões profundas e melhorar a mobilidade.',
@@ -59,6 +55,12 @@ export class Services {
     description: 'Foco em pontos de dor e tensão, aliviando desconfortos musculares específicos.',
     price: 150,
     image: '/image/servicos/Massagem-Relaxante.png'
+  },
+  {
+    name: 'Drenagem linfática',
+    description: 'Massagem suave que estimula o sistema linfático, reduzindo inchaços e retenção de líquidos.',
+    price: 150,
+    image: '/image/servicos/Drenagem-Infarica.png'
   }
 ];
 
