@@ -1,0 +1,20 @@
+<section class="plans py-5" id="planos">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Planos</h2>
+
+    <div class="row g-4">
+      @for (plan of plans; track plan.name) {
+        <div class="col-md-4">
+          <div class="plan-card h-100 p-4 text-center" [class.featured]="plan.featured">
+            <h5 class="fw-semibold mb-1">{{ plan.name }}</h5>
+            <p class="text-secondary small mb-3">{{ plan.sessions }} sessão(ões)</p>
+            <p class="fw-bold fs-4 mb-3">R$ {{ plan.price }}</p>
+            <button class="btn-plan" (click)="selectPlan(plan)">
+              Agendar
+            </button>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

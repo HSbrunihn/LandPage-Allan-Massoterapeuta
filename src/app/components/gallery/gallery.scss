@@ -1,0 +1,25 @@
+@use '../../../styles/variables' as *;
+
+.gallery {
+  background-color: white;
+}
+
+.gallery-carousel {
+  max-width: 700px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.gallery-carousel .carousel-item img,
+.gallery-placeholder {
+  height: 400px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.gallery-placeholder {
+  background-color: $color-bg-light;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

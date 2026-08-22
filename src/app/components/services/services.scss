@@ -1,0 +1,34 @@
+@use '../../../styles/variables' as *;
+
+.services {
+  background-color: $color-bg-light;
+}
+
+.service-card {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #e5e3da;
+  overflow: hidden;
+}
+
+.service-image {
+  height: 160px;
+}
+
+.service-image-placeholder {
+  height: 100%;
+  background-color: $color-bg-light;
+}
+
+.btn-service {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  background-color: $color-primary;
+  color: white;
+
+  &:hover {
+    background-color: $color-primary-dark;
+  }
+}

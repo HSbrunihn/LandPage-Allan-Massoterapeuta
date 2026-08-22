@@ -1,0 +1,20 @@
+@use '../../../styles/variables' as *;
+
+.navbar-brand {
+  color: $color-primary-dark;
+  font-size: 1.25rem;
+}
+
+.nav-link {
+  color: $color-text;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.navbar-logo {
+  height: 40px;
+  width: auto;
+}

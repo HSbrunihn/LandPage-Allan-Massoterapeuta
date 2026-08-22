@@ -1,0 +1,45 @@
+<section class="gallery py-5" id="galeria">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-4">Galeria</h2>
+
+    <div
+      id="galleryCarousel"
+      class="carousel slide gallery-carousel mx-auto"
+      data-bs-ride="carousel"
+      data-bs-interval="3000"
+      data-bs-pause="false"
+    >
+      <div class="carousel-indicators">
+        @for (image of images; track image.alt; let i = $index) {
+          <button
+            type="button"
+            data-bs-target="#galleryCarousel"
+            [attr.data-bs-slide-to]="i"
+            [class.active]="i === 0"
+          ></button>
+        }
+      </div>
+
+      <div class="carousel-inner">
+        @for (image of images; track image.alt; let i = $index) {
+          <div class="carousel-item" [class.active]="i === 0">
+            @if (image.src) {
+              <img [src]="image.src" [alt]="image.alt" class="d-block w-100" />
+            } @else {
+              <div class="gallery-placeholder d-flex align-items-center justify-content-center">
+                <span class="text-muted small">{{ image.alt }}</span>
+              </div>
+            }
+          </div>
+        }
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>

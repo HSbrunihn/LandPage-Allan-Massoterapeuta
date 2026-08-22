@@ -1,0 +1,29 @@
+@use '../../../styles/variables' as *;
+
+.footer {
+  background-color: white;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+
+  li {
+    margin-bottom: 0;
+  }
+
+  a {
+    color: $color-text-secondary;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}
+
+.footer-divider {
+  border-top: 1px solid #e5e3da;
+  opacity: 1;
+}
