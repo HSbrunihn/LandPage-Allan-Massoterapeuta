@@ -4,7 +4,7 @@ import { Injectable } from '@angular/core';
   providedIn: 'root'
 })
 export class Whatsapp {
-  private readonly phoneNumber = '5545999782140';
+  private readonly phoneNumber = '554599857540';
 
   generateMessage(itemName: string): string {
     return `Olá! Tenho interesse no serviço ${itemName}. Gostaria de saber mais informações e verificar a disponibilidade.`;
